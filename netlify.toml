@@ -1,0 +1,5 @@
+# Restaurant board is a static site (plain HTML/CSS/JS, no build step).
+# The app lives in the restaurant-board/ folder, so Netlify publishes that folder.
+[build]
+  publish = "restaurant-board"
+  command = ""
